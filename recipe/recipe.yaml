@@ -1,5 +1,5 @@
 context:
-  version: "0.30.0"
+  version: "0.31.3"
 
 package:
   name: all-smi
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://github.com/lablup/all-smi/archive/refs/tags/v${{ version }}.tar.gz
-  sha256: 16a495e7e79c675b5813a655effd2d9315963d09a2ce31ceee99dfa1aad65d16
+  sha256: 396cc46e5c0e755162f937db20d5b134816f3f3e33c6cde9ed62244f6fce202c
 
 build:
   number: 0
